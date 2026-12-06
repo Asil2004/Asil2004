@@ -1,6 +1,6 @@
 # Hi, I'm Asilbek 👋
 
-Student at **Navoi State University of Mining and Technologies** (Uzbekistan) 🇺🇿.
+Master at **Navoi State University of Mining and Technologies** (Uzbekistan) 🇺🇿.
 I build things where **AI meets hardware and engineering**: CAD automation, autonomous robots, IoT devices
 and practical AI tools.
 
